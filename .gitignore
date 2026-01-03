@@ -1,0 +1,8 @@
+node_modules/
+*.log
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.env
+dist/
+build/
